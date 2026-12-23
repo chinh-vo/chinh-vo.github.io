@@ -1,33 +1,51 @@
 ---
-layout: about
-title: about
+layout: personal
+title: Home
 permalink: /
-subtitle: <a href='#'>Seoul National University</a>. 1 Gwanak-ro, Gwanak-gu, Seoul 08826.
-
-profile:
-  align: left
-  image: prof_pic_chinh.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Building 200</p>
-    <p>College of Argriculture and Life Sciences</p>
-
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
-
-announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
-latest_posts:
-  enabled: false
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+nav: true
+nav_order: 1
 ---
 
-- PhD student
-- Research Interests
+{% assign me = site.data.profile %}
 
-## I love you anh Chat
+<section class="hero shell">
+  <h1>{{ me.name }}</h1>
+  <p class="hero-role">{{ me.role }}<br>{{ me.affiliation }}</p>
+  <p class="hero-copy">{{ me.intro }}</p>
+  <div class="hero-links">
+    <a class="text-link" href="{{ '/publications/' | relative_url }}">Publications</a>
+    <a class="text-link" href="{{ '/cv/' | relative_url }}">CV</a>
+    <a class="text-link" href="mailto:{{ me.email }}">Email</a>
+  </div>
+</section>
 
+<section class="section shell about">
+  <div>
+    <h2>{{ me.about_heading }}</h2>
+    {% for paragraph in me.about %}
+    <p>{{ paragraph }}</p>
+    {% endfor %}
+  </div>
+  <img src="{{ me.photo | relative_url }}" alt="Portrait of {{ me.name }}" width="413" height="551">
+</section>
+
+<section class="section shell">
+  <h2>Research interests</h2>
+  <div class="topics">
+    {% for topic in me.research %}
+    <article>
+      <h3>{{ topic.title }}</h3>
+      <p>{{ topic.text }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section shell">
+  <h2>Recent publications</h2>
+  <ul class="rows">
+    {% assign selected = site.data.publications.articles | where: "selected", true %}
+    {% for item in selected %}{% include publication_row.liquid item=item %}{% endfor %}
+  </ul>
+  <a class="text-link" href="{{ '/publications/' | relative_url }}">All publications and talks</a>
+</section>

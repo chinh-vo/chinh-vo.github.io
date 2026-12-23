@@ -1,0 +1,43 @@
+# Newest first. Optional field: link (a DOI or paper URL) adds a "Paper" link.
+articles:
+  - title: "Industrialization and Agricultural Development in Southeast Asia: Evidence from a Panel ARDL Model"
+    authors: Vo, T.C.
+    venue: Journal of International Trade and Commerce
+    details: 22(5), 243–262
+    year: 2026
+    selected: true
+  - title: The Consistency of Cooperative Reform and Rural Development in Viet Nam
+    authors: Vo, T.C., & Ji, S.T.
+    venue: Journal of The Korean Regional Development Association
+    details: 37(4), 147–174
+    note: In Korean
+    year: 2025
+    selected: true
+  - title: The Tasting of Korean Fresh Strawberry Matters Significantly for Vietnam Consumers
+    authors: Vo, T.C., Ji, S.T., & Kim, T.Y.
+    venue: Journal of Agricultural Management and Policy
+    details: 50(3), 359–383
+    year: 2023
+    selected: true
+  - title: "A Study on the Structural Changes of Cashew Nut’s Global Trade Network: Focused on Vietnam"
+    authors: Vo, T.C., & Ji, S.T.
+    venue: Journal of International Trade and Commerce
+    details: 17(1), 21–38
+    year: 2021
+
+talks:
+  - title: "Human Capital Structure and Industrial Technology Capability: A Simultaneous Equation Model Approach"
+    authors: Vo, T.C., & An, D.H.
+    venue: 64th Congress of the European Regional Science Association
+    details: Athens, Greece
+    date: Aug 26–29, 2025
+  - title: "Effects of Technology on Productivity: A Comparative Analysis of Conventional and Sustainable Rice Farming Systems in Thailand"
+    authors: Vo, T.C., Kim, T.Y., & An, D.H.
+    venue: 64th Annual Meeting of the Western Regional Science Association
+    details: Henderson (Las Vegas), USA
+    date: Feb 12–15, 2025
+  - title: An Analysis of the Relationship between Industrialization and Agricultural Development in Southeast Asian Countries
+    authors: Vo, T.C., & An, D.H.
+    venue: 63rd Congress of the European Regional Science Association
+    details: Terceira, Portugal
+    date: Aug 26–30, 2024

@@ -1,0 +1,27 @@
+{% assign item = include.item %}
+<li class="row">
+  <div>
+    <h3>{{ item.title }}</h3>
+    {% if item.subtitle %}
+      <p>{{ item.subtitle }}</p>
+    {% endif %}
+    {% if item.org %}
+      <p>{{ item.org }}</p>
+    {% endif %}
+    {% if item.role %}
+      <p>{{ item.role }}</p>
+    {% endif %}
+    {% if item.points %}
+      <ul class="points">
+        {% for point in item.points %}
+          <li>{{ point }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  </div>
+  {% if item.date %}
+    <div class="row-meta">
+      <span>{{ item.date }}</span>
+    </div>
+  {% endif %}
+</li>

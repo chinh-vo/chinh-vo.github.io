@@ -1,0 +1,44 @@
+# Main facts about you. Edit here and every page updates.
+name: Vo Thi Chinh
+role: Ph.D. student in Economics
+affiliation: Seoul National University
+email: chinh96@snu.ac.kr
+photo: /assets/img/prof_pic_chinh.jpg
+address:
+  - Building 200, College of Agriculture and Life Sciences
+  - Seoul National University
+  - 1 Gwanak-ro, Gwanak-gu, Seoul 08826, Korea
+# To offer a PDF download on the CV page, put the file in assets/pdf/ and set e.g.
+# cv_pdf: /assets/pdf/CV_Chinh.pdf
+cv_pdf:
+
+intro: >-
+  I study how industrialization, technology and human capital shape
+  agriculture and rural development, with a focus on Vietnam, Thailand
+  and the wider Southeast Asian region.
+
+about_heading: Economics research between Korea and Southeast Asia.
+about:
+  - >-
+    I am a Ph.D. student in Economics at Seoul National University, supported by
+    the Hyundai Motor Global Scholarship. I also hold a master’s degree in
+    International Cooperation from Seoul National University and a bachelor’s degree
+    in Oriental Studies from Dalat University, where I graduated as valedictorian.
+  - >-
+    Before my doctorate I led the Vietnam business team at KPOWER and advised
+    Korean companies and investors at the Consulate General of the Republic of Korea
+    in Ho Chi Minh City. I work in Vietnamese, Korean and English.
+
+research:
+  - title: Industrialization and agriculture
+    text: >-
+      How industrial growth and agricultural development move together in
+      Southeast Asian countries, using panel time-series methods.
+  - title: Technology and human capital
+    text: >-
+      How technology affects farm productivity, from conventional and sustainable
+      rice farming in Thailand to human capital and industrial technology capability.
+  - title: Trade, consumers and rural institutions
+    text: >-
+      Cashew nut trade networks, Vietnamese demand for Korean strawberries, and
+      cooperative reform in rural Vietnam.
