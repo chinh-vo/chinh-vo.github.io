@@ -1,15 +1,17 @@
-# Newest first. Optional field: link (a DOI or paper URL) adds a "Paper" link.
+# Newest first. Optional field: link (the KCI page of the paper) adds a "View on KCI" link.
 articles:
   - title: "Industrialization and Agricultural Development in Southeast Asia: Evidence from a Panel ARDL Model"
     authors: Vo, T.C.
     venue: Journal of International Trade and Commerce
     details: 22(5), 243–262
+    link: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003403150
     year: 2026
     selected: true
   - title: The Consistency of Cooperative Reform and Rural Development in Viet Nam
     authors: Vo, T.C., & Ji, S.T.
     venue: Journal of The Korean Regional Development Association
     details: 37(4), 147–174
+    link: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003269202
     note: In Korean
     year: 2025
     selected: true
@@ -17,12 +19,14 @@ articles:
     authors: Vo, T.C., Ji, S.T., & Kim, T.Y.
     venue: Journal of Agricultural Management and Policy
     details: 50(3), 359–383
+    link: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003004773
     year: 2023
     selected: true
   - title: "A Study on the Structural Changes of Cashew Nut’s Global Trade Network: Focused on Vietnam"
     authors: Vo, T.C., & Ji, S.T.
     venue: Journal of International Trade and Commerce
     details: 17(1), 21–38
+    link: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002692907
     year: 2021
 
 talks:

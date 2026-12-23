@@ -11,7 +11,7 @@
   <div class="row-meta">
     <span>{{ item.date | default: item.year }}</span>
     {% if item.link -%}
-      <a class="text-link" href="{{ item.link }}">Paper</a>
+      <a class="text-link" href="{{ item.link }}" aria-label="View on KCI: {{ item.title | escape }}">View on KCI</a>
     {%- endif %}
   </div>
 </li>
