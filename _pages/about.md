@@ -41,6 +41,27 @@ nav_order: 1
   </div>
 </section>
 
+{% assign thesis = site.data.dissertation %}
+
+<section class="section shell">
+  <h2>Dissertation</h2>
+  <div class="thesis">
+    <h3>{{ thesis.title }}</h3>
+    <p>{{ thesis.summary }}</p>
+  </div>
+  <ul class="rows">
+    {% for essay in thesis.essays %}
+    <li class="row">
+      <div>
+        <h3>{{ essay.title }}</h3>
+        <p>{{ essay.text }}</p>
+      </div>
+      <div class="row-meta"><span>{{ essay.data }}</span></div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
 <section class="section shell">
   <h2>Recent publications</h2>
   <ul class="rows">

@@ -9,12 +9,12 @@ last_name: Vo Thi
 contact_note: >
   You can even add a little note about which of these is the best way to reach you.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Ph.D. student in Economics at Seoul National University, studying industrialization, technology and rural development in Southeast Asia.
+  Ph.D. student in Economics at Seoul National University, working on foreign direct investment, uncertainty and regional economics in Korea, Vietnam and Southeast Asia.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: Vo Thi Chinh, economics, Seoul National University, agricultural development, Southeast Asia
+keywords: Vo Thi Chinh, international economics, regional economics, foreign direct investment, uncertainty, Korea, Vietnam, Southeast Asia
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 

@@ -13,11 +13,11 @@ address:
 cv_pdf:
 
 intro: >-
-  I study how industrialization, technology and human capital shape
-  agriculture and rural development, with a focus on Vietnam, Thailand
-  and the wider Southeast Asian region.
+  I work on international and regional economics, with a focus on Korea, Vietnam
+  and Southeast Asia. My dissertation examines how economic and policy uncertainty
+  shapes foreign direct investment.
 
-about_heading: Economics research between Korea and Southeast Asia.
+about_heading: International and regional economics, from Korea to Southeast Asia.
 about:
   - >-
     I am a Ph.D. student in Economics at Seoul National University, supported by
@@ -30,15 +30,15 @@ about:
     in Ho Chi Minh City. I work in Vietnamese, Korean and English.
 
 research:
-  - title: Industrialization and agriculture
+  - title: International economics
     text: >-
-      How industrial growth and agricultural development move together in
-      Southeast Asian countries, using panel time-series methods.
-  - title: Technology and human capital
+      Foreign direct investment, economic and policy uncertainty, and international trade,
+      including how firms choose when, where and how to invest abroad.
+  - title: Regional economics
     text: >-
-      How technology affects farm productivity, from conventional and sustainable
-      rice farming in Thailand to human capital and industrial technology capability.
-  - title: Trade, consumers and rural institutions
+      Investment, industrialization and development in Korea, Vietnam and the
+      wider Southeast Asian region.
+  - title: Agricultural and rural development
     text: >-
-      Cashew nut trade networks, Vietnamese demand for Korean strawberries, and
-      cooperative reform in rural Vietnam.
+      Farm technology and productivity in Thailand, cooperative reform in Vietnam,
+      and agricultural trade between Vietnam and its partners.

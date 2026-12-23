@@ -1,0 +1,25 @@
+title: Three Essays on Economic and Policy Uncertainty and Foreign Direct Investment
+subtitle: Ph.D. dissertation, Seoul National University. Advisor Donghwan An
+date: Feb 2027 (expected)
+summary: >-
+  Most studies relate foreign direct investment (FDI) to a single index of uncertainty.
+  My dissertation asks which kinds of uncertainty matter, where they arise,
+  and how firms adjust their investment in response.
+essays:
+  - title: "Looking Back Before Investing: Past Uncertainty and the Determinants of FDI"
+    text: >-
+      Higher host-country uncertainty over the previous three to five years is associated
+      with lower FDI inflows, while uncertainty in the previous year alone is not.
+      Trade openness is associated with FDI only when past uncertainty is low.
+    data: 101 countries, 2005–2024
+  - title: "Policy Uncertainty and Investment Lumpiness: Evidence from Korean Outward FDI"
+    text: >-
+      Among monetary, fiscal, trade and foreign exchange policy uncertainty, fiscal policy
+      uncertainty is the most consistently associated with lower Korean investment abroad,
+      mainly in industries whose capital comes in many small units.
+    data: 17 industries, 1990–2024
+  - title: "Uncertainty and the Composition of FDI Commitments: Entry Mode and Sectoral Evidence from Vietnam"
+    text: >-
+      Higher uncertainty in investors’ home countries is associated with larger commitments
+      to Vietnam, through the expansion of existing affiliates rather than new entry or acquisitions.
+    data: 31 source countries, 2014–2024
