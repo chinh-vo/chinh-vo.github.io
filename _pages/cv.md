@@ -10,6 +10,7 @@ nav_order: 4
 {% assign cv = site.data.cv %}
 
 {% if site.data.profile.cv_pdf %}
+
 <p class="shell pdf-link"><a class="text-link" href="{{ site.data.profile.cv_pdf | relative_url }}">Download PDF</a></p>
 {% endif %}
 

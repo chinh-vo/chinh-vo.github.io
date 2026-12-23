@@ -153,8 +153,7 @@ a:focus-visible {
   position: absolute;
   inset: 0 calc(50% - 50vw);
   z-index: -1;
-  background:
-    radial-gradient(42% 60% at 20% 45%, #ffffff26, #ffffff0a 46%, transparent 74%),
+  background: radial-gradient(42% 60% at 20% 45%, #ffffff26, #ffffff0a 46%, transparent 74%),
     radial-gradient(40% 56% at 80% 55%, #bacde624, #bacde60a 46%, transparent 75%);
   -webkit-mask: linear-gradient(#000 60%, transparent);
   mask: linear-gradient(#000 60%, transparent);
