@@ -20,13 +20,13 @@ nav_order: 1
 </section>
 
 <section class="section shell about">
+  <img src="{{ me.photo | relative_url }}" alt="Portrait of {{ me.name }}" width="413" height="551">
   <div>
     <h2>{{ me.about_heading }}</h2>
     {% for paragraph in me.about %}
     <p>{{ paragraph }}</p>
     {% endfor %}
   </div>
-  <img src="{{ me.photo | relative_url }}" alt="Portrait of {{ me.name }}" width="413" height="551">
 </section>
 
 <section class="section shell">
